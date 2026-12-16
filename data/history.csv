@@ -196,3 +196,5 @@ checked_at,route_id,probe_type,outbound_date,return_date,price,airlines,stops,du
 2026-12-14T16:20:53+00:00,blr_mxp_bid,rotating,2027-03-19,2027-04-02,58433,Oman Air / SWISS,2,2190,,,
 2026-12-14T16:21:01+00:00,blr_mxp_bid,recheck,2027-03-20,2027-04-03,60099,Akasa Air / Etihad,1,1505,,,
 2026-12-15T20:52:54+00:00,blr_mxp_bid,rotating,2027-03-20,2027-04-03,62409,Akasa Air / Etihad,1,775,,,
+2026-12-16T12:53:17+00:00,blr_mxp_bid,rotating,2027-03-26,2027-04-09,60782,Etihad,1,1490,,,
+2026-12-16T12:53:28+00:00,blr_mxp_bid,recheck,2027-03-20,2027-04-03,62714,Etihad,1,1110,,,
