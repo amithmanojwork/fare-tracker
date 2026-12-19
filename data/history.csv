@@ -201,3 +201,4 @@ checked_at,route_id,probe_type,outbound_date,return_date,price,airlines,stops,du
 2026-12-17T07:45:17+00:00,blr_mxp_bid,rotating,2027-03-27,2027-04-10,64968,Akasa Air / Etihad,1,775,,,
 2026-12-18T07:10:59+00:00,blr_mxp_bid,rotating,2027-03-19,2027-04-02,61094,Akasa Air / Etihad,1,775,,,
 2026-12-18T07:11:05+00:00,blr_mxp_bid,recheck,2027-03-20,2027-04-03,63619,Akasa Air / Etihad,1,775,,,
+2026-12-19T06:57:40+00:00,blr_mxp_bid,rotating,2027-03-20,2027-04-03,60126,Akasa Air / Etihad,1,775,,,
