@@ -18,10 +18,10 @@
     }
   },
   "cursor": {
-    "blr_fco_biz": 125,
-    "blr_mxp_bid": 125,
-    "blr_mxp_biz": 125,
-    "blr_zrh_biz": 125
+    "blr_fco_biz": 126,
+    "blr_mxp_bid": 126,
+    "blr_mxp_biz": 126,
+    "blr_zrh_biz": 126
   },
   "last_alert": {
     "blr_fco_biz": "2026-08-27T13:06:00.876372+00:00",
